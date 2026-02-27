@@ -29,4 +29,4 @@ class OrderSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Order
-        fields = '__all__'
+        fields = ['user', 'delivery_crew', 'status', 'total', 'date', 'order_items']

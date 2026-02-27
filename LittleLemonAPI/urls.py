@@ -1,10 +1,11 @@
 from django.urls import path, include
-from .views import MenuItemsViewSet, ManagerUsersView, ManagerUserRemoveView, DeliveryCrewUsersView, DeliveryCrewUserRemoveView, CartViewSet
+from .views import MenuItemsViewSet, ManagerUsersView, ManagerUserRemoveView, DeliveryCrewUsersView, DeliveryCrewUserRemoveView, CartViewSet, OrdersViewSet
 from rest_framework.routers import DefaultRouter
 
 router = DefaultRouter()
 router.register(r'menu-items', MenuItemsViewSet, basename='menu-items')
 router.register(r'cart', CartViewSet, basename='cart')
+router.register(r'orders', OrdersViewSet, basename='orders')
 
 urlpatterns_2 = [
     path('groups/manager/users/', ManagerUsersView.as_view()),
